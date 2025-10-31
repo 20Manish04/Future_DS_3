@@ -1,0 +1,201 @@
+Student_ID,Well versed with the subject,Explains concepts in an understandable way,Use of presentation,Degree of difficulty of assignments,Solves doubts willingly,Structuring of the course,Provides support for students going above and beyond,Course recommendation based on relevance,Average_Rating,Satisfaction_Level,Student_Comments,Sentiment_Score,Sentiment_Label
+1,7,4,8,5,7,10,3,7,6.375,Medium,The instructor explained the concepts very clearly.,0,Positive
+2,8,5,4,8,8,3,6,5,5.875,Medium,I didn’t get enough support for doubts.,0,Neutral
+3,2,8,6,2,5,1,10,6,5,Medium,I liked the teaching style and presentation quality.,1,Positive
+4,9,1,10,3,7,4,9,3,5.75,Medium,I didn’t get enough support for doubts.,0,Neutral
+5,5,3,7,5,9,7,2,4,5.25,Medium,I didn’t get enough support for doubts.,0,Neutral
+6,9,2,10,9,10,5,2,4,6.375,Medium,I didn’t get enough support for doubts.,0,Neutral
+7,7,8,3,1,4,2,8,4,4.625,Low,Needs improvement in structure and clarity.,0,Neutral
+8,2,6,6,10,4,6,2,10,5.75,Medium,Assignments were tough but helped me learn.,0,Negative
+9,2,10,4,8,7,9,8,5,6.625,Medium,The pace was too fast to follow properly.,0,Positive
+10,2,5,8,10,9,9,1,9,6.625,Medium,The course was too difficult and needed more examples.,0,Neutral
+11,7,9,8,1,8,8,3,1,5.625,Medium,The course was too difficult and needed more examples.,0,Neutral
+12,8,3,3,1,5,10,7,10,5.875,Medium,Amazing course! Would recommend to others.,1,Positive
+13,9,7,9,8,2,1,7,7,6.25,Medium,Enjoyed the sessions and learned a lot.,1,Positive
+14,8,5,3,8,6,3,1,3,4.625,Low,I didn’t get enough support for doubts.,0,Neutral
+15,5,3,1,5,10,7,7,9,5.875,Medium,Good explanations but could use more visuals.,1,Positive
+16,10,10,3,7,1,4,4,5,5.5,Medium,The instructor explained the concepts very clearly.,0,Positive
+17,7,7,4,7,3,6,2,10,5.75,Medium,I didn’t get enough support for doubts.,0,Neutral
+18,9,5,6,4,10,7,9,7,7.125,Medium,Good explanations but could use more visuals.,1,Positive
+19,1,1,9,9,4,9,3,7,5.375,Medium,Amazing course! Would recommend to others.,1,Positive
+20,6,8,9,5,1,3,10,8,6.25,Medium,The pace was too fast to follow properly.,0,Positive
+21,6,8,9,4,1,1,10,4,5.375,Medium,I didn’t get enough support for doubts.,0,Neutral
+22,7,2,3,1,5,1,8,1,3.5,Low,Assignments were tough but helped me learn.,0,Negative
+23,1,2,2,6,7,5,1,1,3.125,Low,Enjoyed the sessions and learned a lot.,1,Positive
+24,3,2,5,10,6,7,4,7,5.5,Medium,I liked the teaching style and presentation quality.,1,Positive
+25,8,1,6,8,5,4,2,6,5,Medium,Enjoyed the sessions and learned a lot.,1,Positive
+26,6,1,9,6,3,4,4,3,4.5,Low,Enjoyed the sessions and learned a lot.,1,Positive
+27,10,3,3,4,7,4,9,1,5.125,Medium,Enjoyed the sessions and learned a lot.,1,Positive
+28,8,7,2,8,1,9,9,2,5.75,Medium,Enjoyed the sessions and learned a lot.,1,Positive
+29,7,10,3,7,10,9,4,1,6.375,Medium,The instructor explained the concepts very clearly.,0,Positive
+30,2,1,5,5,7,9,9,3,5.125,Medium,The instructor explained the concepts very clearly.,0,Positive
+31,3,3,4,8,6,8,1,8,5.125,Medium,The instructor explained the concepts very clearly.,0,Positive
+32,4,1,8,4,6,8,4,3,4.75,Low,The instructor explained the concepts very clearly.,0,Positive
+33,9,3,9,2,2,2,6,3,4.5,Low,The course was too difficult and needed more examples.,0,Neutral
+34,9,4,1,4,1,5,4,8,4.5,Low,The instructor explained the concepts very clearly.,0,Positive
+35,8,7,3,1,1,3,6,7,4.5,Low,Good explanations but could use more visuals.,1,Positive
+36,6,6,6,3,6,8,2,5,5.25,Medium,I liked the teaching style and presentation quality.,1,Positive
+37,1,1,5,3,4,3,1,1,2.375,Low,The pace was too fast to follow properly.,0,Positive
+38,5,6,3,9,5,8,1,5,5.25,Medium,The instructor explained the concepts very clearly.,0,Positive
+39,3,1,4,5,7,1,3,2,3.25,Low,Enjoyed the sessions and learned a lot.,1,Positive
+40,9,10,6,10,3,8,8,2,7,Medium,I didn’t get enough support for doubts.,0,Neutral
+41,6,7,2,10,2,10,1,8,5.75,Medium,I liked the teaching style and presentation quality.,1,Positive
+42,1,9,6,7,10,7,10,3,6.625,Medium,Good explanations but could use more visuals.,1,Positive
+43,2,9,8,10,7,9,4,4,6.625,Medium,I liked the teaching style and presentation quality.,1,Positive
+44,1,8,3,7,2,2,7,6,4.5,Low,The pace was too fast to follow properly.,0,Positive
+45,3,9,10,6,10,10,6,1,6.875,Medium,The course was too difficult and needed more examples.,0,Neutral
+46,4,10,6,6,5,1,8,5,5.625,Medium,Amazing course! Would recommend to others.,1,Positive
+47,5,7,4,6,4,3,7,8,5.5,Medium,Enjoyed the sessions and learned a lot.,1,Positive
+48,4,2,10,3,1,8,3,10,5.125,Medium,I didn’t get enough support for doubts.,0,Neutral
+49,7,10,5,10,5,7,9,5,7.25,Medium,Needs improvement in structure and clarity.,0,Neutral
+50,1,10,10,1,2,6,9,8,5.875,Medium,Good explanations but could use more visuals.,1,Positive
+51,5,1,7,5,6,7,3,10,5.5,Medium,The pace was too fast to follow properly.,0,Positive
+52,3,5,6,9,5,1,4,5,4.75,Low,Needs improvement in structure and clarity.,0,Neutral
+53,10,10,5,7,4,1,5,7,6.125,Medium,I liked the teaching style and presentation quality.,1,Positive
+54,10,10,6,5,4,2,4,10,6.375,Medium,I didn’t get enough support for doubts.,0,Neutral
+55,10,3,10,1,8,5,4,8,6.125,Medium,I liked the teaching style and presentation quality.,1,Positive
+56,7,2,1,4,8,2,3,1,3.5,Low,Assignments were tough but helped me learn.,0,Negative
+57,1,3,5,3,1,1,8,10,4,Low,Enjoyed the sessions and learned a lot.,1,Positive
+58,2,3,2,3,7,1,10,8,4.5,Low,Enjoyed the sessions and learned a lot.,1,Positive
+59,10,10,10,2,3,9,7,4,6.875,Medium,I liked the teaching style and presentation quality.,1,Positive
+60,10,5,2,8,4,9,5,9,6.5,Medium,Enjoyed the sessions and learned a lot.,1,Positive
+61,4,10,5,9,8,3,1,3,5.375,Medium,Amazing course! Would recommend to others.,1,Positive
+62,4,2,1,7,8,7,5,1,4.375,Low,Amazing course! Would recommend to others.,1,Positive
+63,7,7,9,3,9,1,1,4,5.125,Medium,The instructor explained the concepts very clearly.,0,Positive
+64,9,6,3,1,4,9,3,9,5.5,Medium,I didn’t get enough support for doubts.,0,Neutral
+65,7,4,3,10,5,5,3,9,5.75,Medium,The course was too difficult and needed more examples.,0,Neutral
+66,4,5,4,5,7,9,7,5,5.75,Medium,The pace was too fast to follow properly.,0,Positive
+67,10,10,7,10,5,3,7,2,6.75,Medium,Assignments were tough but helped me learn.,0,Negative
+68,9,10,10,1,6,7,8,10,7.625,Medium,Good explanations but could use more visuals.,1,Positive
+69,9,2,10,2,5,5,6,3,5.25,Medium,The pace was too fast to follow properly.,0,Positive
+70,8,1,6,4,1,7,9,4,5,Medium,Good explanations but could use more visuals.,1,Positive
+71,4,6,3,6,7,10,10,3,6.125,Medium,I liked the teaching style and presentation quality.,1,Positive
+72,7,3,2,10,4,8,9,7,6.25,Medium,The instructor explained the concepts very clearly.,0,Positive
+73,1,3,9,1,9,8,1,6,4.75,Low,Enjoyed the sessions and learned a lot.,1,Positive
+74,5,6,10,5,6,5,5,4,5.75,Medium,Assignments were tough but helped me learn.,0,Negative
+75,3,3,4,9,2,9,1,1,4,Low,Assignments were tough but helped me learn.,0,Negative
+76,5,6,6,3,7,9,10,8,6.75,Medium,I didn’t get enough support for doubts.,0,Neutral
+77,6,8,5,8,10,4,10,8,7.375,Medium,I liked the teaching style and presentation quality.,1,Positive
+78,10,2,5,9,4,6,1,9,5.75,Medium,Good explanations but could use more visuals.,1,Positive
+79,1,5,4,3,6,2,3,5,3.625,Low,Assignments were tough but helped me learn.,0,Negative
+80,9,2,10,8,2,5,7,8,6.375,Medium,The course was too difficult and needed more examples.,0,Neutral
+81,1,6,1,2,1,5,10,9,4.375,Low,Needs improvement in structure and clarity.,0,Neutral
+82,6,1,1,2,9,3,1,5,3.5,Low,I didn’t get enough support for doubts.,0,Neutral
+83,7,6,1,5,5,6,3,5,4.75,Low,The pace was too fast to follow properly.,0,Positive
+84,7,5,5,5,10,10,3,1,5.75,Medium,Good explanations but could use more visuals.,1,Positive
+85,5,9,1,3,4,1,1,8,4,Low,The pace was too fast to follow properly.,0,Positive
+86,2,8,7,10,10,2,6,6,6.375,Medium,Good explanations but could use more visuals.,1,Positive
+87,3,2,1,6,5,9,1,7,4.25,Low,Amazing course! Would recommend to others.,1,Positive
+88,5,5,2,3,7,6,2,6,4.5,Low,Enjoyed the sessions and learned a lot.,1,Positive
+89,2,2,2,3,2,4,9,6,3.75,Low,The pace was too fast to follow properly.,0,Positive
+90,1,8,7,10,3,1,5,4,4.875,Low,Needs improvement in structure and clarity.,0,Neutral
+91,10,8,1,10,1,4,8,5,5.875,Medium,I liked the teaching style and presentation quality.,1,Positive
+92,2,6,5,2,3,9,7,7,5.125,Medium,Needs improvement in structure and clarity.,0,Neutral
+93,6,8,4,8,4,8,9,3,6.25,Medium,The course was too difficult and needed more examples.,0,Neutral
+94,3,2,10,3,3,5,5,2,4.125,Low,Needs improvement in structure and clarity.,0,Neutral
+95,10,6,5,6,1,5,9,10,6.5,Medium,Good explanations but could use more visuals.,1,Positive
+96,2,1,10,9,10,9,9,6,7,Medium,I didn’t get enough support for doubts.,0,Neutral
+97,8,1,10,4,1,8,1,3,4.5,Low,Assignments were tough but helped me learn.,0,Negative
+98,4,8,6,10,7,8,2,10,6.875,Medium,Assignments were tough but helped me learn.,0,Negative
+99,8,3,7,3,7,2,10,6,5.75,Medium,Enjoyed the sessions and learned a lot.,1,Positive
+100,3,3,9,7,5,10,7,9,6.625,Medium,I didn’t get enough support for doubts.,0,Neutral
+101,1,7,6,10,9,1,4,9,5.875,Medium,I didn’t get enough support for doubts.,0,Neutral
+102,4,10,3,9,2,4,6,2,5,Medium,Amazing course! Would recommend to others.,1,Positive
+103,8,8,1,3,10,9,5,6,6.25,Medium,The course was too difficult and needed more examples.,0,Neutral
+104,4,10,2,8,6,5,9,1,5.625,Medium,Needs improvement in structure and clarity.,0,Neutral
+105,5,6,5,6,6,7,4,8,5.875,Medium,Needs improvement in structure and clarity.,0,Neutral
+106,7,9,7,3,3,8,5,4,5.75,Medium,Good explanations but could use more visuals.,1,Positive
+107,8,6,2,4,4,6,6,1,4.625,Low,Enjoyed the sessions and learned a lot.,1,Positive
+108,8,6,3,9,2,8,10,3,6.125,Medium,Amazing course! Would recommend to others.,1,Positive
+109,5,6,10,6,4,3,4,1,4.875,Low,Needs improvement in structure and clarity.,0,Neutral
+110,4,1,1,10,6,5,4,3,4.25,Low,I liked the teaching style and presentation quality.,1,Positive
+111,1,6,2,8,10,5,7,10,6.125,Medium,The pace was too fast to follow properly.,0,Positive
+112,2,8,2,4,1,5,9,1,4,Low,Good explanations but could use more visuals.,1,Positive
+113,9,8,6,7,3,1,5,2,5.125,Medium,I didn’t get enough support for doubts.,0,Neutral
+114,5,8,9,2,3,3,1,8,4.875,Low,I liked the teaching style and presentation quality.,1,Positive
+115,6,8,9,5,3,5,5,5,5.75,Medium,The pace was too fast to follow properly.,0,Positive
+116,3,10,4,9,10,9,2,8,6.875,Medium,The instructor explained the concepts very clearly.,0,Positive
+117,8,7,8,3,6,1,7,1,5.125,Medium,Amazing course! Would recommend to others.,1,Positive
+118,9,1,1,7,2,5,8,8,5.125,Medium,Good explanations but could use more visuals.,1,Positive
+119,3,7,3,6,6,3,7,3,4.75,Low,I didn’t get enough support for doubts.,0,Neutral
+120,8,10,4,1,4,7,4,6,5.5,Medium,Good explanations but could use more visuals.,1,Positive
+121,9,1,5,7,1,4,6,2,4.375,Low,The pace was too fast to follow properly.,0,Positive
+122,10,5,10,1,6,6,4,8,6.25,Medium,I didn’t get enough support for doubts.,0,Neutral
+123,4,8,8,5,4,2,3,3,4.625,Low,Assignments were tough but helped me learn.,0,Negative
+124,4,4,10,5,4,10,8,6,6.375,Medium,I liked the teaching style and presentation quality.,1,Positive
+125,6,8,7,10,10,8,2,9,7.5,Medium,Assignments were tough but helped me learn.,0,Negative
+126,1,8,4,4,5,8,5,8,5.375,Medium,Good explanations but could use more visuals.,1,Positive
+127,10,1,10,9,6,3,8,9,7,Medium,The course was too difficult and needed more examples.,0,Neutral
+128,6,7,1,5,5,10,4,6,5.5,Medium,Amazing course! Would recommend to others.,1,Positive
+129,7,9,1,6,7,3,8,5,5.75,Medium,I liked the teaching style and presentation quality.,1,Positive
+130,9,5,9,10,4,9,5,10,7.625,Medium,Needs improvement in structure and clarity.,0,Neutral
+131,9,3,4,9,10,6,2,7,6.25,Medium,Enjoyed the sessions and learned a lot.,1,Positive
+132,2,2,1,3,6,8,9,7,4.75,Low,I liked the teaching style and presentation quality.,1,Positive
+133,4,6,5,8,1,1,6,10,5.125,Medium,I didn’t get enough support for doubts.,0,Neutral
+134,2,5,1,7,1,4,9,1,3.75,Low,Needs improvement in structure and clarity.,0,Neutral
+135,4,6,6,8,1,7,1,7,5,Medium,Amazing course! Would recommend to others.,1,Positive
+136,3,8,3,1,8,3,2,1,3.625,Low,Amazing course! Would recommend to others.,1,Positive
+137,3,2,2,6,1,2,6,3,3.125,Low,Good explanations but could use more visuals.,1,Positive
+138,4,1,8,7,7,3,10,10,6.25,Medium,Good explanations but could use more visuals.,1,Positive
+139,3,2,1,7,7,2,7,8,4.625,Low,I liked the teaching style and presentation quality.,1,Positive
+140,1,9,7,3,8,7,8,6,6.125,Medium,The instructor explained the concepts very clearly.,0,Positive
+141,9,5,3,3,1,8,2,3,4.25,Low,Needs improvement in structure and clarity.,0,Neutral
+142,8,8,4,4,5,6,5,7,5.875,Medium,I didn’t get enough support for doubts.,0,Neutral
+143,2,7,10,7,1,7,5,3,5.25,Medium,Amazing course! Would recommend to others.,1,Positive
+144,3,4,2,2,1,5,4,10,3.875,Low,Needs improvement in structure and clarity.,0,Neutral
+145,2,3,7,7,4,5,5,6,4.875,Low,The instructor explained the concepts very clearly.,0,Positive
+146,9,2,5,3,4,10,6,8,5.875,Medium,Enjoyed the sessions and learned a lot.,1,Positive
+147,1,10,8,7,1,2,3,1,4.125,Low,The pace was too fast to follow properly.,0,Positive
+148,9,8,2,9,7,9,6,6,7,Medium,The pace was too fast to follow properly.,0,Positive
+149,4,10,10,2,7,5,6,2,5.75,Medium,The instructor explained the concepts very clearly.,0,Positive
+150,5,10,4,9,6,2,1,5,5.25,Medium,Enjoyed the sessions and learned a lot.,1,Positive
+151,9,6,10,7,5,10,6,5,7.25,Medium,Assignments were tough but helped me learn.,0,Negative
+152,9,6,8,2,9,5,7,10,7,Medium,Needs improvement in structure and clarity.,0,Neutral
+153,1,10,5,10,2,6,1,3,4.75,Low,I liked the teaching style and presentation quality.,1,Positive
+154,5,4,3,10,5,8,4,1,5,Medium,The course was too difficult and needed more examples.,0,Neutral
+155,7,8,3,6,2,7,8,6,5.875,Medium,Assignments were tough but helped me learn.,0,Negative
+156,6,5,8,1,10,4,4,3,5.125,Medium,The instructor explained the concepts very clearly.,0,Positive
+157,3,4,1,2,9,10,2,5,4.5,Low,The instructor explained the concepts very clearly.,0,Positive
+158,9,9,8,1,1,9,8,10,6.875,Medium,I liked the teaching style and presentation quality.,1,Positive
+159,9,7,3,3,2,5,3,6,4.75,Low,Needs improvement in structure and clarity.,0,Neutral
+160,2,3,5,1,1,10,9,7,4.75,Low,Needs improvement in structure and clarity.,0,Neutral
+161,1,8,3,8,5,1,7,5,4.75,Low,Needs improvement in structure and clarity.,0,Neutral
+162,6,6,8,9,2,9,10,9,7.375,Medium,The instructor explained the concepts very clearly.,0,Positive
+163,10,10,7,1,7,10,5,6,7,Medium,I didn’t get enough support for doubts.,0,Neutral
+164,10,7,5,7,9,3,8,2,6.375,Medium,The course was too difficult and needed more examples.,0,Neutral
+165,7,2,4,7,3,2,10,7,5.25,Medium,I didn’t get enough support for doubts.,0,Neutral
+166,1,8,3,2,3,5,8,10,5,Medium,I didn’t get enough support for doubts.,0,Neutral
+167,7,7,7,8,1,4,6,9,6.125,Medium,The instructor explained the concepts very clearly.,0,Positive
+168,2,1,10,2,7,3,10,2,4.625,Low,The pace was too fast to follow properly.,0,Positive
+169,7,2,3,7,4,1,5,9,4.75,Low,Assignments were tough but helped me learn.,0,Negative
+170,8,9,10,9,7,4,5,1,6.625,Medium,Good explanations but could use more visuals.,1,Positive
+171,1,3,8,2,4,2,5,9,4.25,Low,I liked the teaching style and presentation quality.,1,Positive
+172,1,5,9,1,9,8,4,10,5.875,Medium,Enjoyed the sessions and learned a lot.,1,Positive
+173,5,5,6,7,8,8,2,9,6.25,Medium,The instructor explained the concepts very clearly.,0,Positive
+174,7,4,4,8,4,6,5,3,5.125,Medium,Enjoyed the sessions and learned a lot.,1,Positive
+175,10,2,9,10,9,1,10,3,6.75,Medium,The instructor explained the concepts very clearly.,0,Positive
+176,8,6,5,5,6,7,1,9,5.875,Medium,The instructor explained the concepts very clearly.,0,Positive
+177,3,4,10,1,10,3,2,2,4.375,Low,I liked the teaching style and presentation quality.,1,Positive
+178,1,8,3,3,6,8,9,9,5.875,Medium,The instructor explained the concepts very clearly.,0,Positive
+179,4,5,2,9,8,3,9,3,5.375,Medium,I didn’t get enough support for doubts.,0,Neutral
+180,9,2,10,9,8,9,5,2,6.75,Medium,The pace was too fast to follow properly.,0,Positive
+181,8,6,8,5,10,2,6,5,6.25,Medium,The instructor explained the concepts very clearly.,0,Positive
+182,5,1,2,8,3,10,3,8,5,Medium,I liked the teaching style and presentation quality.,1,Positive
+183,8,2,8,1,6,8,3,8,5.5,Medium,I liked the teaching style and presentation quality.,1,Positive
+184,1,9,9,5,10,4,6,7,6.375,Medium,The course was too difficult and needed more examples.,0,Neutral
+185,5,10,9,3,7,10,10,5,7.375,Medium,I liked the teaching style and presentation quality.,1,Positive
+186,7,2,4,2,7,2,1,9,4.25,Low,The instructor explained the concepts very clearly.,0,Positive
+187,1,8,2,8,3,6,3,7,4.75,Low,Assignments were tough but helped me learn.,0,Negative
+188,10,9,2,5,6,4,4,4,5.5,Medium,Needs improvement in structure and clarity.,0,Neutral
+189,2,4,1,6,1,10,6,1,3.875,Low,Needs improvement in structure and clarity.,0,Neutral
+190,6,10,8,2,2,4,3,4,4.875,Low,Enjoyed the sessions and learned a lot.,1,Positive
+191,7,1,6,3,10,7,10,2,5.75,Medium,Good explanations but could use more visuals.,1,Positive
+192,2,4,1,3,9,7,7,4,4.625,Low,Enjoyed the sessions and learned a lot.,1,Positive
+193,2,4,6,3,1,8,5,5,4.25,Low,I didn’t get enough support for doubts.,0,Neutral
+194,4,6,3,9,5,3,1,10,5.125,Medium,The pace was too fast to follow properly.,0,Positive
+195,6,2,3,1,9,8,2,8,4.875,Low,The instructor explained the concepts very clearly.,0,Positive
+196,9,1,5,8,2,4,7,3,4.875,Low,The pace was too fast to follow properly.,0,Positive
+197,5,8,10,3,4,9,7,1,5.875,Medium,Needs improvement in structure and clarity.,0,Neutral
+198,4,4,9,6,9,6,6,5,6.125,Medium,The course was too difficult and needed more examples.,0,Neutral
+199,5,2,8,8,1,8,5,2,4.875,Low,Enjoyed the sessions and learned a lot.,1,Positive
+200,2,6,9,1,6,9,8,6,5.875,Medium,Good explanations but could use more visuals.,1,Positive
